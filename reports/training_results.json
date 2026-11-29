@@ -1,0 +1,6 @@
+{
+    "test_loss": 0.3698994219303131,
+    "test_accuracy": 0.8750531673431396,
+    "epochs_completed": 10,
+    "classes": 47
+}
